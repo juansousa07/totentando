@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Principal</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f0f0f0;
+            margin-top: 50px;
+        }
+
+        a{
+            display: block;
+            margin: 20px;
+            font-size: 22px;
+            text-decoration: none;
+            color: black;
+        }
+
+        img{
+            width: 250px;
+            margin: 10px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Meu Site</h1>
+
+    <a href="pages/azul.html">Página Azul</a>
+    <a href="pages/verde.html">Página Verde</a>
+    <a href="pages/cinza.html">Página Cinza</a>
+
+    <h2>Imagens</h2>
+
+    <img src="img/imagem1.jpg" alt="">
+    <img src="img/imagem2.jpg" alt="">
+    <img src="img/imagem3.jpg" alt="">
+
+</body>
+</html>
